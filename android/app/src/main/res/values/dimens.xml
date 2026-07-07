@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="item_card_height">120dp</dimen>
+    <dimen name="item_image_width_ratio">0.382</dimen>
+    <dimen name="card_margin">8dp</dimen>
+    <dimen name="card_padding">12dp</dimen>
+    <dimen name="fab_margin">16dp</dimen>
+    <dimen name="text_name_size">16sp</dimen>
+    <dimen name="text_description_size">13sp</dimen>
+    <dimen name="text_tag_size">11sp</dimen>
+    <dimen name="text_category_size">12sp</dimen>
+    <dimen name="section_padding">16dp</dimen>
+</resources>

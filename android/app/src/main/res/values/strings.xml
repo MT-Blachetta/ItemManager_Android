@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">Item Register</string>
+    <string name="title_items">My Items</string>
+    <string name="btn_add_item">Add Item</string>
+    <string name="btn_add_category">Add Category</string>
+    <string name="btn_filter">Filter</string>
+    <string name="btn_reset_filters">Reset Filters</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_edit">Edit</string>
+
+    <string name="label_name">Name</string>
+    <string name="label_description">Description</string>
+    <string name="label_category">Category</string>
+    <string name="label_tags">Tags (comma separated)</string>
+    <string name="label_image">Image</string>
+    <string name="label_icon">Icon</string>
+    <string name="label_parent_category">Parent Category</string>
+
+    <string name="hint_name">Enter name…</string>
+    <string name="hint_description">Enter description…</string>
+    <string name="hint_tags">e.g. electronics, gadget, blue</string>
+    <string name="hint_search">Search items…</string>
+
+    <string name="title_add_item">Add Item</string>
+    <string name="title_edit_item">Edit Item</string>
+    <string name="title_add_category">Add Category</string>
+    <string name="title_filter">Filter Items</string>
+
+    <string name="action_take_photo">Take Photo</string>
+    <string name="action_choose_image">Choose from Gallery</string>
+    <string name="action_remove_image">Remove Image</string>
+
+    <string name="msg_no_items">No items found. Tap + to add your first item.</string>
+    <string name="msg_item_saved">Item saved successfully.</string>
+    <string name="msg_item_deleted">Item deleted.</string>
+    <string name="msg_category_saved">Category saved successfully.</string>
+    <string name="msg_error_generic">An error occurred. Please try again.</string>
+    <string name="msg_confirm_delete_item">Delete this item?</string>
+    <string name="msg_confirm_delete_category">Delete this category? Its items will be moved to \'None\'.</string>
+    <string name="msg_filters_reset">Filters reset.</string>
+
+    <string name="filter_name_label">Item Name</string>
+    <string name="filter_category_label">Category</string>
+    <string name="filter_tag_label">Tag</string>
+    <string name="filter_apply">Apply Filters</string>
+
+    <string name="none_category">None</string>
+    <string name="select_category">Select category…</string>
+    <string name="no_filters_active">No filters active</string>
+    <string name="filters_active">Filters active</string>
+</resources>
